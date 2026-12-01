@@ -508,6 +508,7 @@
         "quiet_environment": "Make sure you’re in a well-lit, quiet environment with a strong internet connection. We recommend the use of a headset.",
         "title": "Session requirements:"
       },
+      "test_language": "Test language: {{studyLanguageName}}",
       "test_type": {
         "survey": "Survey",
         "task_based_test": "Task based",
